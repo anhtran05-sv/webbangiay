@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Shoe Store</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #f5f6fa;
+        }
+
+        /* HEADER */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background: white;
+        }
+
+        .menu a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #333;
+        }
+
+        /* BANNER */
+        .banner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 50px;
+            background: #eaeef5;
+        }
+
+        .banner h1 {
+            font-size: 40px;
+        }
+
+        .btn {
+            background: #3b5bdb;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            border: none;
+        }
+
+        .banner img {
+            width: 350px;
+        }
+
+        /* CATEGORY */
+        .category {
+            padding: 40px;
+        }
+
+        .category-list {
+            display: flex;
+            gap: 20px;
+        }
+
+        .category-item {
+            background: white;
+            border-radius: 12px;
+            padding: 10px;
+            width: 200px;
+            text-align: center;
+        }
+
+        .category-item img {
+            width: 100%;
+        }
+
+        /* PRODUCTS */
+        .products {
+            padding: 40px;
+        }
+
+        .product-list {
+            display: flex;
+            gap: 20px;
+        }
+
+        .product {
+            background: white;
+            border-radius: 12px;
+            padding: 15px;
+            width: 220px;
+            text-align: center;
+        }
+
+        .product img {
+            width: 100%;
+        }
+
+        .price {
+            color: #3b5bdb;
+            font-weight: bold;
+        }
+
+        /* FOOTER */
+        .footer {
+            background: #1e293b;
+            color: white;
+            padding: 40px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+    <h2>ShoeStore</h2>
+    <div class="menu">
+        <a href="#">Trang chủ</a>
+        <a href="#">Giày nam</a>
+        <a href="#">Giày nữ</a>
+        <a href="#">Sneaker</a>
+        <a href="#">Liên hệ</a>
+    </div>
+</div>
+
+<!-- BANNER -->
+<div class="banner">
+    <div>
+        <h3>NEW SNEAKER COLLECTION</h3>
+        <h1>Sale up to 30%</h1>
+        <button class="btn">Shop Now</button>
+    </div>
+    <img src="https://static.nike.com/a/images/t_default/air-max.png">
+</div>
+
+<!-- CATEGORY -->
+<div class="category">
+    <h2>Danh Mục Sản Phẩm</h2>
+    <div class="category-list">
+        <div class="category-item">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff">
+            <p>Giày Nam</p>
+        </div>
+        <div class="category-item">
+            <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77">
+            <p>Giày Nữ</p>
+        </div>
+        <div class="category-item">
+            <img src="https://images.unsplash.com/photo-1519744346363-d8c6f1e7f1a4">
+            <p>Giày Thể Thao</p>
+        </div>
+        <div class="category-item">
+            <img src="https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb">
+            <p>Sneaker</p>
+        </div>
+    </div>
+</div>
+
+<!-- PRODUCTS -->
+<div class="products">
+    <h2>Sản Phẩm Nổi Bật</h2>
+    <div class="product-list">
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff">
+            <h3>Nike Air Max</h3>
+            <p class="price">2.500.000đ</p>
+            <button class="btn">Thêm vào giỏ</button>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5">
+            <h3>Adidas Ultra Boost</h3>
+            <p class="price">3.200.000đ</p>
+            <button class="btn">Thêm vào giỏ</button>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1584735175315-9d5df23be620">
+            <h3>Converse Chuck 70</h3>
+            <p class="price">1.500.000đ</p>
+            <button class="btn">Thêm vào giỏ</button>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1606813909353-6e1d5c5b3e6f">
+            <h3>Puma RS-X</h3>
+            <p class="price">2.100.000đ</p>
+            <button class="btn">Thêm vào giỏ</button>
+        </div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    <h2>ShoeStore</h2>
+    <p>Địa chỉ: TP.HCM</p>
+    <p>Email: shoestore@gmail.com</p>
+    <p>Hotline: 0123456789</p>
+</div>
+
+</body>
+</html>
